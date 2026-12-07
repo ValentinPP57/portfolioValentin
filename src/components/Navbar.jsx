@@ -1,28 +1,22 @@
-import { useState, useEffect } from 'react';
+import useDarkMode from '../hooks/useDarkMode';
 
 const Navbar = () => {
-  const [darkMode, setDarkMode] = useState(true);
+  const [darkMode, setDarkMode] = useDarkMode();
+  const base = import.meta.env.BASE_URL;
 
-  useEffect(() => {
-    if (darkMode) {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-    }
-  }, [darkMode]);
-
+  // liens valables depuis l'accueil comme depuis la page Projets
   const Sommaire = [
-    { name: "Accueil", href: "#home" },
-    { name: "Projets", href: "#projects" },
-    { name: "Compétences", href: "#skills" },
-    { name: "Contact", href: "#contact" },
+    { name: "Accueil", href: `${base}#home` },
+    { name: "Projets", href: `${base}projets/` },
+    { name: "Compétences", href: `${base}#skills` },
+    { name: "Contact", href: `${base}#contact` },
   ];
 
   return (
     <nav className="fixed top-0 left-0 w-full backdrop-blur-md shadow-md z-50 border-b border-neutral-200 dark:border-neutral-800 bg-white/70 dark:bg-darkBg/70 transition-colors duration-500 font-mono">
       <div className="w-full px-8 lg:px-12 py-4 flex justify-between gap-6 lg:grid lg:grid-cols-3 items-center">
         <div className="flex justify-start">
-          <h1 className="text-xl font-bold text-accent tracking-wide whitespace-nowrap">Valentin Peupion</h1>
+          <a href={base} className="text-xl font-bold text-accent tracking-wide whitespace-nowrap">Valentin Peupion</a>
         </div>
 
         <ul className="hidden md:flex justify-center gap-6 lg:gap-10 text-slate-900 dark:text-neutral-100 font-bold text-base tracking-wide">

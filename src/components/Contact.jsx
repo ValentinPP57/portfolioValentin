@@ -164,10 +164,6 @@ const Contact = () => {
             </div>
           </form>
         </div>
-
-        <div className="mt-24 pt-8 border-t border-slate-200 dark:border-neutral-800 text-center text-slate-400 dark:text-neutral-600 text-sm">
-          Réalisé par Valentin Peupion
-        </div>
       </div>
     </section>
   );
