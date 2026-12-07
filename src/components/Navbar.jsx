@@ -20,12 +20,12 @@ const Navbar = () => {
 
   return (
     <nav className="fixed top-0 left-0 w-full backdrop-blur-md shadow-md z-50 border-b border-neutral-200 dark:border-neutral-800 bg-white/70 dark:bg-darkBg/70 transition-colors duration-500 font-mono">
-      <div className="w-full px-8 md:px-12 py-4 flex justify-between md:grid md:grid-cols-3 items-center">
+      <div className="w-full px-8 lg:px-12 py-4 flex justify-between gap-6 lg:grid lg:grid-cols-3 items-center">
         <div className="flex justify-start">
           <h1 className="text-xl font-bold text-accent tracking-wide whitespace-nowrap">Valentin Peupion</h1>
         </div>
 
-        <ul className="hidden md:flex justify-center gap-10 text-slate-900 dark:text-neutral-100 font-bold text-base tracking-wide">
+        <ul className="hidden md:flex justify-center gap-6 lg:gap-10 text-slate-900 dark:text-neutral-100 font-bold text-base tracking-wide">
           {Sommaire.map((element) => (
             <li key={element.name}>
               <a href={element.href} className="hover:text-accent dark:hover:text-accent opacity-80 hover:opacity-100 transition-all duration-300 relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-accent hover:after:w-full after:transition-all after:duration-300">

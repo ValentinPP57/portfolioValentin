@@ -78,7 +78,7 @@ const Contact = () => {
             <div className="flex flex-col gap-4">
               {/* GitHub */}
               <a href="https://github.com/ValentinPP57" className="flex items-center gap-3 text-slate-600 dark:text-neutral-400 hover:text-accent dark:hover:text-accent transition-colors group">
-                <div className="w-10 h-10 rounded-full border border-slate-200 dark:border-neutral-800 flex items-center justify-center group-hover:border-accent transition-colors">
+                <div className="w-10 h-10 shrink-0 rounded-full border border-slate-200 dark:border-neutral-800 flex items-center justify-center group-hover:border-accent transition-colors">
                   <img 
                     src={`${import.meta.env.BASE_URL}contact/git_black.svg`}
                     alt="GitHub" 
@@ -90,10 +90,10 @@ const Contact = () => {
 
               {/* LinkedIn */}
               <a href="https://www.linkedin.com/in/valentin-peupion/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-slate-600 dark:text-neutral-400 hover:text-accent dark:hover:text-accent transition-colors group">
-                <div className="w-10 h-10 rounded-full border border-slate-200 dark:border-neutral-800 flex items-center justify-center group-hover:border-accent transition-colors">
+                <div className="w-10 h-10 shrink-0 rounded-full border border-slate-200 dark:border-neutral-800 flex items-center justify-center group-hover:border-accent transition-colors">
                   <img 
                     src={`${import.meta.env.BASE_URL}contact/linkedin_black.svg`} 
-                    alt="GitHub" 
+                    alt="LinkedIn" 
                     className="w-5 h-5 object-contain dark:invert"
                   />
                 </div>
@@ -102,7 +102,7 @@ const Contact = () => {
 
               {/* Email */}
               <button onClick={CopierEmail} type="button" className="flex items-center gap-3 text-slate-600 dark:text-neutral-400 hover:text-accent dark:hover:text-accent transition-colors group w-full text-left focus:outline-none">
-                <div className="w-10 h-10 rounded-full border border-slate-200 dark:border-neutral-800 flex items-center justify-center group-hover:border-accent transition-colors overflow-hidden">
+                <div className="w-10 h-10 shrink-0 rounded-full border border-slate-200 dark:border-neutral-800 flex items-center justify-center group-hover:border-accent transition-colors overflow-hidden">
                   <img 
                     src={`${import.meta.env.BASE_URL}contact/mail_black.svg`}
                     alt="Email" 
@@ -122,7 +122,7 @@ const Contact = () => {
           </div>
 
           {/* Formulaire */}
-          <form onSubmit={EnvoieEmail} className="md:w-2/3 w-full">
+          <form onSubmit={EnvoieEmail} className="w-full md:flex-1 md:min-w-0">
             <div className="flex flex-col gap-5">
               <div className="flex flex-col sm:flex-row gap-5">
                 <input 
@@ -131,7 +131,7 @@ const Contact = () => {
                   value={formData.user_name}
                   onChange={ChangeEtat}
                   placeholder="Votre nom..." 
-                  className="flex-1 bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-slate-900 dark:text-white focus:outline-none focus:border-accent transition-colors shadow-sm" 
+                  className="flex-1 min-w-0 bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-slate-900 dark:text-white focus:outline-none focus:border-accent transition-colors shadow-sm" 
                 />
                 <input 
                   type="email" 
@@ -139,7 +139,7 @@ const Contact = () => {
                   value={formData.user_email}
                   onChange={ChangeEtat}
                   placeholder="Votre email..." 
-                  className="flex-1 bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-slate-900 dark:text-white focus:outline-none focus:border-accent transition-colors shadow-sm" 
+                  className="flex-1 min-w-0 bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-slate-900 dark:text-white focus:outline-none focus:border-accent transition-colors shadow-sm" 
                 />
               </div>
               <textarea 

@@ -70,8 +70,8 @@ const Accueil = () => {
           </h1>
           
           <p className="md:text-2xl text-xl text-slate-900 dark:text-neutral-200 text-lg mb-8 max-w-lg leading-20 font-mono">
-            <span className="md:text-3xl font-bold font-serif block">Bienvenue sur mon protfolio !</span> <br className="hidden md:block" />
-            je suis <span className="font-bold">Valentin Peupion</span>, j'ai {age} ans et je suis actuellement étudiant en Bachelor à Epitech.
+            <span className="md:text-3xl font-bold font-serif block">Bienvenue sur mon portfolio !</span> <br className="hidden md:block" />
+            Je suis <span className="font-bold">Valentin Peupion</span>, j'ai {age} ans et je suis actuellement étudiant en Bachelor à Epitech.
           </p>
           
           <a href={`${import.meta.env.BASE_URL}CV Valentin Peupion.pdf`}
